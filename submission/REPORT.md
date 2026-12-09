@@ -5,7 +5,7 @@
 | Mục | Ghi nhận |
 |---|---|
 | Mode và model thực dùng | _(điền)_ |
-| Lý do chọn ngưỡng trước val | _(điền)_ |
+| Lý do chọn ngưỡng trước val | Giữ ngưỡng mẫu đã công bố trước khi tạo ứng viên. Trên 40 cặp, yêu cầu tăng ròng ít nhất 4 bài (+10 điểm phần trăm) và tối đa 2 hồi quy. Chặn mọi hồi quy trên bài protected và mọi lỗi nghiêm trọng. Giới hạn tăng token ở 20% để kiểm soát chi phí. Báo p và khoảng tin cậy 90% để thể hiện độ bất định của mẫu, dùng các ngưỡng vận hành để quyết định và yêu cầu smoke đạt 3/3 khi đổi phiên bản. |
 | Có dùng ứng viên mẫu hoặc sửa tay không | _(điền)_ |
 
 ## Bảng từ bằng chứng
