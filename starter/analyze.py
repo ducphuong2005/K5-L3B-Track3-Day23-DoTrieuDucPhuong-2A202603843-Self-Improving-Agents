@@ -1,5 +1,7 @@
 from dataclasses import dataclass
 
+from harness.contracts import read_jsonl
+
 
 class SplitError(ValueError):
     pass
@@ -14,6 +16,12 @@ class Cluster:
     split: str = "dev"
 
 
+def _require_dev(rows: list[dict]) -> None:
+    for index, row in enumerate(rows, start=1):
+        if not isinstance(row, dict) or row.get("split") != "dev":
+            raise SplitError(f"Bản ghi {index} phải có split=dev")
+
+
 def load_dev_trace(path: str) -> list[dict]:
     """Đọc tệp UTF-8 JSONL tại path, trả danh sách object theo thứ tự tệp.
 
@@ -23,7 +31,9 @@ def load_dev_trace(path: str) -> list[dict]:
 
     Xem docs/GUIDE.md § CP1, docs/CONTRACTS.md § Tác vụ và trace.
     """
-    raise NotImplementedError("TODO T1: load_dev_trace")
+    rows = read_jsonl(path)
+    _require_dev(rows)
+    return rows
 
 
 def cluster_failures(rows: list[dict], min_size: int = 3) -> list[Cluster]:
@@ -38,4 +48,32 @@ def cluster_failures(rows: list[dict], min_size: int = 3) -> list[Cluster]:
 
     Xem docs/GUIDE.md § CP1, docs/CONTRACTS.md § Hàm học viên.
     """
-    raise NotImplementedError("TODO T1: cluster_failures")
+    if min_size < 1:
+        raise ValueError("min_size phải lớn hơn hoặc bằng 1")
+    _require_dev(rows)
+
+    task_ids_by_key: dict[str, set[str]] = {}
+    evidence_by_key: dict[str, list[dict]] = {}
+    for row in rows:
+        tags = row.get("failed_tags", [])
+        if row["passed"] or not tags:
+            continue
+
+        key = f"{row['family']}:{tags[0]}"
+        task_id = row["task_id"]
+        task_ids_by_key.setdefault(key, set()).add(task_id)
+        evidence = evidence_by_key.setdefault(key, [])
+        for event in row.get("events", []):
+            if event.get("type") == "test_result":
+                evidence.append({"task_id": task_id, "split": row["split"], "event": event})
+
+    clusters = []
+    for key, task_ids in sorted(task_ids_by_key.items()):
+        evidence = evidence_by_key[key]
+        if len(task_ids) >= min_size and len(evidence) >= 2:
+            clusters.append(Cluster(
+                key=key,
+                task_ids=sorted(task_ids),
+                evidence=sorted(evidence, key=lambda item: item["task_id"]),
+            ))
+    return clusters
