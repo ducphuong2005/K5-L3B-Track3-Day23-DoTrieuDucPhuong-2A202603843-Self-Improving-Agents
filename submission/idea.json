@@ -1,8 +1,12 @@
 {
-  "target_cluster": "_(điền)_",
-  "hypothesis": "_(điền)_",
-  "lesson": "_(điền)_",
-  "evidence_task_ids": [],
-  "predicted_delta_pp": null,
-  "predicted_token_change_pct": null
+  "target_cluster": "chunk:edge_empty",
+  "hypothesis": "v0 có thể trả về danh sách lô rỗng khi đầu vào rỗng, dù hợp đồng của chunk yêu cầu từ chối đầu vào này.",
+  "lesson": "For chunk, reject empty input and nonpositive batch sizes, and preserve the final partial batch for valid input.",
+  "evidence_task_ids": [
+    "dev-chunk-50ce085b3a",
+    "dev-chunk-5a0b7d48d0",
+    "dev-chunk-f227677edf"
+  ],
+  "predicted_delta_pp": 7.5,
+  "predicted_token_change_pct": 6.5
 }
