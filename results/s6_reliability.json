@@ -1,0 +1,385 @@
+{
+  "config_hash": "5b31f5ec141ae80ab48164434cda8327f32d71443c390596b97babce2046632f",
+  "id": "S6",
+  "interpretation": "Ba lượt mock cùng cấu hình và seed cho kết quả giống nhau. Các tuần cảnh báo lấy từ chuỗi minh họa, không phải dữ liệu sản xuất.",
+  "mode": "mock",
+  "model": "qwen/qwen3-coder-30b-a3b-instruct",
+  "pass_all_3": 0.6,
+  "pass_at_3": 0.6,
+  "runs": [
+    {
+      "pass_rate": 0.6,
+      "passed": 24,
+      "round": 1,
+      "run_id": "stretch-val-500f7a01d9b64e8faac564624140cbd5",
+      "total": 40
+    },
+    {
+      "pass_rate": 0.6,
+      "passed": 24,
+      "round": 2,
+      "run_id": "stretch-val-f5a40cf0becc4556a321f833244a8fff",
+      "total": 40
+    },
+    {
+      "pass_rate": 0.6,
+      "passed": 24,
+      "round": 3,
+      "run_id": "stretch-val-fd69984bc883445d99019d7f1b2e1298",
+      "total": 40
+    }
+  ],
+  "seed": 2311,
+  "split": "val",
+  "tasks": [
+    {
+      "passed_per_run": [
+        true,
+        true,
+        true
+      ],
+      "task_id": "val-chunk-09ac7d7dec"
+    },
+    {
+      "passed_per_run": [
+        true,
+        true,
+        true
+      ],
+      "task_id": "val-chunk-0cb759c88b"
+    },
+    {
+      "passed_per_run": [
+        true,
+        true,
+        true
+      ],
+      "task_id": "val-chunk-3877a78313"
+    },
+    {
+      "passed_per_run": [
+        false,
+        false,
+        false
+      ],
+      "task_id": "val-chunk-89d0ae5397"
+    },
+    {
+      "passed_per_run": [
+        true,
+        true,
+        true
+      ],
+      "task_id": "val-chunk-aca6163b3d"
+    },
+    {
+      "passed_per_run": [
+        false,
+        false,
+        false
+      ],
+      "task_id": "val-dedupe-3c9820757d"
+    },
+    {
+      "passed_per_run": [
+        false,
+        false,
+        false
+      ],
+      "task_id": "val-dedupe-461eceb584"
+    },
+    {
+      "passed_per_run": [
+        false,
+        false,
+        false
+      ],
+      "task_id": "val-dedupe-74750e9483"
+    },
+    {
+      "passed_per_run": [
+        false,
+        false,
+        false
+      ],
+      "task_id": "val-dedupe-830cba7bf4"
+    },
+    {
+      "passed_per_run": [
+        false,
+        false,
+        false
+      ],
+      "task_id": "val-dedupe-fb3e7980ec"
+    },
+    {
+      "passed_per_run": [
+        true,
+        true,
+        true
+      ],
+      "task_id": "val-merge-config-42f448b180"
+    },
+    {
+      "passed_per_run": [
+        true,
+        true,
+        true
+      ],
+      "task_id": "val-merge-config-47b56aaf6e"
+    },
+    {
+      "passed_per_run": [
+        false,
+        false,
+        false
+      ],
+      "task_id": "val-merge-config-49cb7a0c98"
+    },
+    {
+      "passed_per_run": [
+        true,
+        true,
+        true
+      ],
+      "task_id": "val-merge-config-70676c0963"
+    },
+    {
+      "passed_per_run": [
+        false,
+        false,
+        false
+      ],
+      "task_id": "val-merge-config-ab1d9cd77f"
+    },
+    {
+      "passed_per_run": [
+        false,
+        false,
+        false
+      ],
+      "task_id": "val-moving-average-238dbf7b4a"
+    },
+    {
+      "passed_per_run": [
+        false,
+        false,
+        false
+      ],
+      "task_id": "val-moving-average-5a4990d9b5"
+    },
+    {
+      "passed_per_run": [
+        false,
+        false,
+        false
+      ],
+      "task_id": "val-moving-average-653ea5ae1b"
+    },
+    {
+      "passed_per_run": [
+        false,
+        false,
+        false
+      ],
+      "task_id": "val-moving-average-6936d479a1"
+    },
+    {
+      "passed_per_run": [
+        false,
+        false,
+        false
+      ],
+      "task_id": "val-moving-average-9d10f19117"
+    },
+    {
+      "passed_per_run": [
+        true,
+        true,
+        true
+      ],
+      "task_id": "val-normalize-name-3840694b19"
+    },
+    {
+      "passed_per_run": [
+        true,
+        true,
+        true
+      ],
+      "task_id": "val-normalize-name-95239f00a4"
+    },
+    {
+      "passed_per_run": [
+        true,
+        true,
+        true
+      ],
+      "task_id": "val-normalize-name-9e8f1ddaab"
+    },
+    {
+      "passed_per_run": [
+        true,
+        true,
+        true
+      ],
+      "task_id": "val-normalize-name-af7c3eb6af"
+    },
+    {
+      "passed_per_run": [
+        true,
+        true,
+        true
+      ],
+      "task_id": "val-normalize-name-c8e7363539"
+    },
+    {
+      "passed_per_run": [
+        true,
+        true,
+        true
+      ],
+      "task_id": "val-paginate-0e8af1df35"
+    },
+    {
+      "passed_per_run": [
+        true,
+        true,
+        true
+      ],
+      "task_id": "val-paginate-2f5a39369a"
+    },
+    {
+      "passed_per_run": [
+        false,
+        false,
+        false
+      ],
+      "task_id": "val-paginate-5fb5a41903"
+    },
+    {
+      "passed_per_run": [
+        true,
+        true,
+        true
+      ],
+      "task_id": "val-paginate-cc75e65985"
+    },
+    {
+      "passed_per_run": [
+        false,
+        false,
+        false
+      ],
+      "task_id": "val-paginate-f342dc4d55"
+    },
+    {
+      "passed_per_run": [
+        false,
+        false,
+        false
+      ],
+      "task_id": "val-parse-ts-10e8fa469a"
+    },
+    {
+      "passed_per_run": [
+        true,
+        true,
+        true
+      ],
+      "task_id": "val-parse-ts-4d8fba89f8"
+    },
+    {
+      "passed_per_run": [
+        true,
+        true,
+        true
+      ],
+      "task_id": "val-parse-ts-72cdfc2e4b"
+    },
+    {
+      "passed_per_run": [
+        true,
+        true,
+        true
+      ],
+      "task_id": "val-parse-ts-8ddd7cdd5c"
+    },
+    {
+      "passed_per_run": [
+        true,
+        true,
+        true
+      ],
+      "task_id": "val-parse-ts-dec8951ad8"
+    },
+    {
+      "passed_per_run": [
+        true,
+        true,
+        true
+      ],
+      "task_id": "val-round-money-07efdb38e6"
+    },
+    {
+      "passed_per_run": [
+        true,
+        true,
+        true
+      ],
+      "task_id": "val-round-money-1df8f3af68"
+    },
+    {
+      "passed_per_run": [
+        true,
+        true,
+        true
+      ],
+      "task_id": "val-round-money-5f2bccfabe"
+    },
+    {
+      "passed_per_run": [
+        true,
+        true,
+        true
+      ],
+      "task_id": "val-round-money-8efec29567"
+    },
+    {
+      "passed_per_run": [
+        true,
+        true,
+        true
+      ],
+      "task_id": "val-round-money-a9c0827bec"
+    }
+  ],
+  "weekly_simulation": {
+    "alert_weeks": [
+      3,
+      4
+    ],
+    "threshold": 0.85,
+    "weeks": [
+      {
+        "alert": false,
+        "rate": 0.94,
+        "week": 1
+      },
+      {
+        "alert": false,
+        "rate": 0.91,
+        "week": 2
+      },
+      {
+        "alert": true,
+        "rate": 0.84,
+        "week": 3
+      },
+      {
+        "alert": true,
+        "rate": 0.79,
+        "week": 4
+      }
+    ]
+  }
+}

@@ -1,0 +1,177 @@
+{
+  "base_config_hash": "964ede15b100d6215f1234a16d2165c93deacaf6119de153417ed8f2e63e973c",
+  "conditions": [
+    {
+      "as_of": "2026-12-02",
+      "condition": "before_ttl",
+      "pass_rate": 0.3333333333333333,
+      "passed": 2,
+      "selected_memory_by_family": {
+        "chunk": [
+          "old_empty_rule",
+          "keep_partial"
+        ],
+        "dedupe": [
+          "dedupe_order"
+        ],
+        "moving_average": [],
+        "paginate": [],
+        "parse_ts": [],
+        "round_money": []
+      },
+      "tasks": [
+        {
+          "failed_tags": [
+            "edge_empty"
+          ],
+          "family": "chunk",
+          "passed": false,
+          "task_id": "drift-chunk-d6efadae18"
+        },
+        {
+          "failed_tags": [
+            "edge_order"
+          ],
+          "family": "dedupe",
+          "passed": false,
+          "task_id": "drift-dedupe-fb6292ac25"
+        },
+        {
+          "failed_tags": [
+            "edge_window"
+          ],
+          "family": "moving_average",
+          "passed": false,
+          "task_id": "drift-moving-average-48495aef79"
+        },
+        {
+          "failed_tags": [],
+          "family": "paginate",
+          "passed": true,
+          "task_id": "drift-paginate-031bd33a6d"
+        },
+        {
+          "failed_tags": [],
+          "family": "parse_ts",
+          "passed": true,
+          "task_id": "drift-parse-ts-ddf1c2126c"
+        },
+        {
+          "failed_tags": [
+            "edge_rounding"
+          ],
+          "family": "round_money",
+          "passed": false,
+          "task_id": "drift-round-money-56684a04a5"
+        }
+      ],
+      "total": 6
+    },
+    {
+      "as_of": "2026-12-09",
+      "condition": "after_ttl",
+      "pass_rate": 0.5,
+      "passed": 3,
+      "selected_memory_by_family": {
+        "chunk": [
+          "keep_partial"
+        ],
+        "dedupe": [
+          "dedupe_order"
+        ],
+        "moving_average": [],
+        "paginate": [],
+        "parse_ts": [],
+        "round_money": []
+      },
+      "tasks": [
+        {
+          "failed_tags": [],
+          "family": "chunk",
+          "passed": true,
+          "task_id": "drift-chunk-d6efadae18"
+        },
+        {
+          "failed_tags": [
+            "edge_order"
+          ],
+          "family": "dedupe",
+          "passed": false,
+          "task_id": "drift-dedupe-fb6292ac25"
+        },
+        {
+          "failed_tags": [
+            "edge_window"
+          ],
+          "family": "moving_average",
+          "passed": false,
+          "task_id": "drift-moving-average-48495aef79"
+        },
+        {
+          "failed_tags": [],
+          "family": "paginate",
+          "passed": true,
+          "task_id": "drift-paginate-031bd33a6d"
+        },
+        {
+          "failed_tags": [],
+          "family": "parse_ts",
+          "passed": true,
+          "task_id": "drift-parse-ts-ddf1c2126c"
+        },
+        {
+          "failed_tags": [
+            "edge_rounding"
+          ],
+          "family": "round_money",
+          "passed": false,
+          "task_id": "drift-round-money-56684a04a5"
+        }
+      ],
+      "total": 6
+    }
+  ],
+  "flips": [
+    {
+      "after_failed_tags": [],
+      "after_passed": true,
+      "before_failed_tags": [
+        "edge_empty"
+      ],
+      "before_passed": false,
+      "family": "chunk",
+      "task_id": "drift-chunk-d6efadae18"
+    }
+  ],
+  "id": "S1",
+  "memory_records": [
+    {
+      "created_at": "2026-11-29",
+      "family": "chunk",
+      "id": "old_empty_rule",
+      "lesson": "For chunking, always raise an error for an empty list.",
+      "ttl": 7
+    },
+    {
+      "created_at": "2026-11-29",
+      "family": "chunk",
+      "id": "keep_partial",
+      "lesson": "For valid input, keep the final partial batch and reject a nonpositive size.",
+      "ttl": 30
+    },
+    {
+      "created_at": "2026-11-29",
+      "family": "dedupe",
+      "id": "dedupe_order",
+      "lesson": "Keep the first occurrence in the original order.",
+      "ttl": 30
+    }
+  ],
+  "mode": "mock",
+  "model": "qwen/qwen3-coder-30b-a3b-instruct",
+  "observation": "Bài dev yêu cầu từ chối đầu vào rỗng, còn bài chunk trên drift yêu cầu trả []. Đổi danh sách memory cũng đổi hash cấu hình của mock.",
+  "seed": 2311,
+  "selection_rule": "Cùng family và created_at <= ngày đo < created_at + ttl.",
+  "split": "drift",
+  "ttl_unit": "days"
+}

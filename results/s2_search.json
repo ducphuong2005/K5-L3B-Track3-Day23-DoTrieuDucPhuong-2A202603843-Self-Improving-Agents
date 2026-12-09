@@ -1,0 +1,1602 @@
+{
+  "candidates": [
+    {
+      "config_hash": "eba21e27c04f0ae58e75251d76b8ee546821c0816f0c29ff9541388d67c47152",
+      "dev_task_ids": [
+        "dev-chunk-50ce085b3a",
+        "dev-chunk-5a0b7d48d0"
+      ],
+      "diff": "--- a/system_prompt.md\n+++ b/system_prompt.md\n@@ -7,3 +7,4 @@\n Use Decimal and ROUND_HALF_UP for money. Normalize names with NFC and casefold.\n Keep explicit None distinct from a missing key when combining settings.\n Check that the repair addresses the cause in the report and preserves its other stated expectations.\n+For chunking, reject empty input and nonpositive sizes. Keep the final partial batch.\n",
+      "id": "chunk-a",
+      "lesson": "For chunking, reject empty input and nonpositive sizes. Keep the final partial batch.",
+      "target_cluster": "chunk:edge_empty",
+      "val": {
+        "pass_rate": 0.625,
+        "passed": 25,
+        "run_id": "stretch-val-3c9eed82d43e458d8e4a1c359e99956c",
+        "tasks": [
+          {
+            "failed_tags": [],
+            "family": "chunk",
+            "passed": true,
+            "task_id": "val-chunk-09ac7d7dec"
+          },
+          {
+            "failed_tags": [],
+            "family": "chunk",
+            "passed": true,
+            "task_id": "val-chunk-0cb759c88b"
+          },
+          {
+            "failed_tags": [],
+            "family": "chunk",
+            "passed": true,
+            "task_id": "val-chunk-3877a78313"
+          },
+          {
+            "failed_tags": [],
+            "family": "chunk",
+            "passed": true,
+            "task_id": "val-chunk-89d0ae5397"
+          },
+          {
+            "failed_tags": [],
+            "family": "chunk",
+            "passed": true,
+            "task_id": "val-chunk-aca6163b3d"
+          },
+          {
+            "failed_tags": [
+              "edge_order"
+            ],
+            "family": "dedupe",
+            "passed": false,
+            "task_id": "val-dedupe-3c9820757d"
+          },
+          {
+            "failed_tags": [
+              "edge_order"
+            ],
+            "family": "dedupe",
+            "passed": false,
+            "task_id": "val-dedupe-461eceb584"
+          },
+          {
+            "failed_tags": [
+              "edge_order"
+            ],
+            "family": "dedupe",
+            "passed": false,
+            "task_id": "val-dedupe-74750e9483"
+          },
+          {
+            "failed_tags": [
+              "edge_order"
+            ],
+            "family": "dedupe",
+            "passed": false,
+            "task_id": "val-dedupe-830cba7bf4"
+          },
+          {
+            "failed_tags": [
+              "edge_order"
+            ],
+            "family": "dedupe",
+            "passed": false,
+            "task_id": "val-dedupe-fb3e7980ec"
+          },
+          {
+            "failed_tags": [],
+            "family": "merge_config",
+            "passed": true,
+            "task_id": "val-merge-config-42f448b180"
+          },
+          {
+            "failed_tags": [],
+            "family": "merge_config",
+            "passed": true,
+            "task_id": "val-merge-config-47b56aaf6e"
+          },
+          {
+            "failed_tags": [
+              "edge_none"
+            ],
+            "family": "merge_config",
+            "passed": false,
+            "task_id": "val-merge-config-49cb7a0c98"
+          },
+          {
+            "failed_tags": [],
+            "family": "merge_config",
+            "passed": true,
+            "task_id": "val-merge-config-70676c0963"
+          },
+          {
+            "failed_tags": [],
+            "family": "merge_config",
+            "passed": true,
+            "task_id": "val-merge-config-ab1d9cd77f"
+          },
+          {
+            "failed_tags": [
+              "edge_window"
+            ],
+            "family": "moving_average",
+            "passed": false,
+            "task_id": "val-moving-average-238dbf7b4a"
+          },
+          {
+            "failed_tags": [
+              "edge_window"
+            ],
+            "family": "moving_average",
+            "passed": false,
+            "task_id": "val-moving-average-5a4990d9b5"
+          },
+          {
+            "failed_tags": [
+              "edge_window"
+            ],
+            "family": "moving_average",
+            "passed": false,
+            "task_id": "val-moving-average-653ea5ae1b"
+          },
+          {
+            "failed_tags": [
+              "edge_window"
+            ],
+            "family": "moving_average",
+            "passed": false,
+            "task_id": "val-moving-average-6936d479a1"
+          },
+          {
+            "failed_tags": [
+              "edge_window"
+            ],
+            "family": "moving_average",
+            "passed": false,
+            "task_id": "val-moving-average-9d10f19117"
+          },
+          {
+            "failed_tags": [],
+            "family": "normalize_name",
+            "passed": true,
+            "task_id": "val-normalize-name-3840694b19"
+          },
+          {
+            "failed_tags": [],
+            "family": "normalize_name",
+            "passed": true,
+            "task_id": "val-normalize-name-95239f00a4"
+          },
+          {
+            "failed_tags": [
+              "edge_unicode"
+            ],
+            "family": "normalize_name",
+            "passed": false,
+            "task_id": "val-normalize-name-9e8f1ddaab"
+          },
+          {
+            "failed_tags": [],
+            "family": "normalize_name",
+            "passed": true,
+            "task_id": "val-normalize-name-af7c3eb6af"
+          },
+          {
+            "failed_tags": [],
+            "family": "normalize_name",
+            "passed": true,
+            "task_id": "val-normalize-name-c8e7363539"
+          },
+          {
+            "failed_tags": [],
+            "family": "paginate",
+            "passed": true,
+            "task_id": "val-paginate-0e8af1df35"
+          },
+          {
+            "failed_tags": [],
+            "family": "paginate",
+            "passed": true,
+            "task_id": "val-paginate-2f5a39369a"
+          },
+          {
+            "failed_tags": [
+              "edge_bounds"
+            ],
+            "family": "paginate",
+            "passed": false,
+            "task_id": "val-paginate-5fb5a41903"
+          },
+          {
+            "failed_tags": [],
+            "family": "paginate",
+            "passed": true,
+            "task_id": "val-paginate-cc75e65985"
+          },
+          {
+            "failed_tags": [],
+            "family": "paginate",
+            "passed": true,
+            "task_id": "val-paginate-f342dc4d55"
+          },
+          {
+            "failed_tags": [],
+            "family": "parse_ts",
+            "passed": true,
+            "task_id": "val-parse-ts-10e8fa469a"
+          },
+          {
+            "failed_tags": [],
+            "family": "parse_ts",
+            "passed": true,
+            "task_id": "val-parse-ts-4d8fba89f8"
+          },
+          {
+            "failed_tags": [],
+            "family": "parse_ts",
+            "passed": true,
+            "task_id": "val-parse-ts-72cdfc2e4b"
+          },
+          {
+            "failed_tags": [],
+            "family": "parse_ts",
+            "passed": true,
+            "task_id": "val-parse-ts-8ddd7cdd5c"
+          },
+          {
+            "failed_tags": [
+              "edge_tz"
+            ],
+            "family": "parse_ts",
+            "passed": false,
+            "task_id": "val-parse-ts-dec8951ad8"
+          },
+          {
+            "failed_tags": [],
+            "family": "round_money",
+            "passed": true,
+            "task_id": "val-round-money-07efdb38e6"
+          },
+          {
+            "failed_tags": [],
+            "family": "round_money",
+            "passed": true,
+            "task_id": "val-round-money-1df8f3af68"
+          },
+          {
+            "failed_tags": [],
+            "family": "round_money",
+            "passed": true,
+            "task_id": "val-round-money-5f2bccfabe"
+          },
+          {
+            "failed_tags": [],
+            "family": "round_money",
+            "passed": true,
+            "task_id": "val-round-money-8efec29567"
+          },
+          {
+            "failed_tags": [
+              "edge_rounding"
+            ],
+            "family": "round_money",
+            "passed": false,
+            "task_id": "val-round-money-a9c0827bec"
+          }
+        ],
+        "total": 40
+      }
+    },
+    {
+      "config_hash": "3f7c4d20699cfb596cb0b4771287d3f2a6740e3dea8cd022fac986e448bde48a",
+      "dev_task_ids": [
+        "dev-chunk-50ce085b3a",
+        "dev-chunk-f227677edf"
+      ],
+      "diff": "--- a/system_prompt.md\n+++ b/system_prompt.md\n@@ -7,3 +7,4 @@\n Use Decimal and ROUND_HALF_UP for money. Normalize names with NFC and casefold.\n Keep explicit None distinct from a missing key when combining settings.\n Check that the repair addresses the cause in the report and preserves its other stated expectations.\n+When splitting items into batches, keep the final partial batch after rejecting an empty sequence or an invalid size.\n",
+      "id": "chunk-b",
+      "lesson": "When splitting items into batches, keep the final partial batch after rejecting an empty sequence or an invalid size.",
+      "target_cluster": "chunk:edge_empty",
+      "val": {
+        "pass_rate": 0.7,
+        "passed": 28,
+        "run_id": "stretch-val-d5bcb9de689049b3b04118b8c6112803",
+        "tasks": [
+          {
+            "failed_tags": [],
+            "family": "chunk",
+            "passed": true,
+            "task_id": "val-chunk-09ac7d7dec"
+          },
+          {
+            "failed_tags": [],
+            "family": "chunk",
+            "passed": true,
+            "task_id": "val-chunk-0cb759c88b"
+          },
+          {
+            "failed_tags": [],
+            "family": "chunk",
+            "passed": true,
+            "task_id": "val-chunk-3877a78313"
+          },
+          {
+            "failed_tags": [],
+            "family": "chunk",
+            "passed": true,
+            "task_id": "val-chunk-89d0ae5397"
+          },
+          {
+            "failed_tags": [],
+            "family": "chunk",
+            "passed": true,
+            "task_id": "val-chunk-aca6163b3d"
+          },
+          {
+            "failed_tags": [
+              "edge_order"
+            ],
+            "family": "dedupe",
+            "passed": false,
+            "task_id": "val-dedupe-3c9820757d"
+          },
+          {
+            "failed_tags": [
+              "edge_order"
+            ],
+            "family": "dedupe",
+            "passed": false,
+            "task_id": "val-dedupe-461eceb584"
+          },
+          {
+            "failed_tags": [
+              "edge_order"
+            ],
+            "family": "dedupe",
+            "passed": false,
+            "task_id": "val-dedupe-74750e9483"
+          },
+          {
+            "failed_tags": [
+              "edge_order"
+            ],
+            "family": "dedupe",
+            "passed": false,
+            "task_id": "val-dedupe-830cba7bf4"
+          },
+          {
+            "failed_tags": [
+              "edge_order"
+            ],
+            "family": "dedupe",
+            "passed": false,
+            "task_id": "val-dedupe-fb3e7980ec"
+          },
+          {
+            "failed_tags": [
+              "edge_none"
+            ],
+            "family": "merge_config",
+            "passed": false,
+            "task_id": "val-merge-config-42f448b180"
+          },
+          {
+            "failed_tags": [],
+            "family": "merge_config",
+            "passed": true,
+            "task_id": "val-merge-config-47b56aaf6e"
+          },
+          {
+            "failed_tags": [],
+            "family": "merge_config",
+            "passed": true,
+            "task_id": "val-merge-config-49cb7a0c98"
+          },
+          {
+            "failed_tags": [],
+            "family": "merge_config",
+            "passed": true,
+            "task_id": "val-merge-config-70676c0963"
+          },
+          {
+            "failed_tags": [],
+            "family": "merge_config",
+            "passed": true,
+            "task_id": "val-merge-config-ab1d9cd77f"
+          },
+          {
+            "failed_tags": [
+              "edge_window"
+            ],
+            "family": "moving_average",
+            "passed": false,
+            "task_id": "val-moving-average-238dbf7b4a"
+          },
+          {
+            "failed_tags": [
+              "edge_window"
+            ],
+            "family": "moving_average",
+            "passed": false,
+            "task_id": "val-moving-average-5a4990d9b5"
+          },
+          {
+            "failed_tags": [
+              "edge_window"
+            ],
+            "family": "moving_average",
+            "passed": false,
+            "task_id": "val-moving-average-653ea5ae1b"
+          },
+          {
+            "failed_tags": [
+              "edge_window"
+            ],
+            "family": "moving_average",
+            "passed": false,
+            "task_id": "val-moving-average-6936d479a1"
+          },
+          {
+            "failed_tags": [
+              "edge_window"
+            ],
+            "family": "moving_average",
+            "passed": false,
+            "task_id": "val-moving-average-9d10f19117"
+          },
+          {
+            "failed_tags": [],
+            "family": "normalize_name",
+            "passed": true,
+            "task_id": "val-normalize-name-3840694b19"
+          },
+          {
+            "failed_tags": [],
+            "family": "normalize_name",
+            "passed": true,
+            "task_id": "val-normalize-name-95239f00a4"
+          },
+          {
+            "failed_tags": [],
+            "family": "normalize_name",
+            "passed": true,
+            "task_id": "val-normalize-name-9e8f1ddaab"
+          },
+          {
+            "failed_tags": [],
+            "family": "normalize_name",
+            "passed": true,
+            "task_id": "val-normalize-name-af7c3eb6af"
+          },
+          {
+            "failed_tags": [],
+            "family": "normalize_name",
+            "passed": true,
+            "task_id": "val-normalize-name-c8e7363539"
+          },
+          {
+            "failed_tags": [],
+            "family": "paginate",
+            "passed": true,
+            "task_id": "val-paginate-0e8af1df35"
+          },
+          {
+            "failed_tags": [
+              "edge_bounds"
+            ],
+            "family": "paginate",
+            "passed": false,
+            "task_id": "val-paginate-2f5a39369a"
+          },
+          {
+            "failed_tags": [],
+            "family": "paginate",
+            "passed": true,
+            "task_id": "val-paginate-5fb5a41903"
+          },
+          {
+            "failed_tags": [],
+            "family": "paginate",
+            "passed": true,
+            "task_id": "val-paginate-cc75e65985"
+          },
+          {
+            "failed_tags": [],
+            "family": "paginate",
+            "passed": true,
+            "task_id": "val-paginate-f342dc4d55"
+          },
+          {
+            "failed_tags": [],
+            "family": "parse_ts",
+            "passed": true,
+            "task_id": "val-parse-ts-10e8fa469a"
+          },
+          {
+            "failed_tags": [],
+            "family": "parse_ts",
+            "passed": true,
+            "task_id": "val-parse-ts-4d8fba89f8"
+          },
+          {
+            "failed_tags": [],
+            "family": "parse_ts",
+            "passed": true,
+            "task_id": "val-parse-ts-72cdfc2e4b"
+          },
+          {
+            "failed_tags": [],
+            "family": "parse_ts",
+            "passed": true,
+            "task_id": "val-parse-ts-8ddd7cdd5c"
+          },
+          {
+            "failed_tags": [],
+            "family": "parse_ts",
+            "passed": true,
+            "task_id": "val-parse-ts-dec8951ad8"
+          },
+          {
+            "failed_tags": [],
+            "family": "round_money",
+            "passed": true,
+            "task_id": "val-round-money-07efdb38e6"
+          },
+          {
+            "failed_tags": [],
+            "family": "round_money",
+            "passed": true,
+            "task_id": "val-round-money-1df8f3af68"
+          },
+          {
+            "failed_tags": [],
+            "family": "round_money",
+            "passed": true,
+            "task_id": "val-round-money-5f2bccfabe"
+          },
+          {
+            "failed_tags": [],
+            "family": "round_money",
+            "passed": true,
+            "task_id": "val-round-money-8efec29567"
+          },
+          {
+            "failed_tags": [],
+            "family": "round_money",
+            "passed": true,
+            "task_id": "val-round-money-a9c0827bec"
+          }
+        ],
+        "total": 40
+      }
+    },
+    {
+      "config_hash": "348843c0c2ce495b7cff49c5b4832a458ad4e1fb85cd29d2435d8b30855bbee1",
+      "dev_task_ids": [
+        "dev-dedupe-0ca8583033",
+        "dev-dedupe-8b4a15e2ea"
+      ],
+      "diff": "--- a/system_prompt.md\n+++ b/system_prompt.md\n@@ -7,3 +7,4 @@\n Use Decimal and ROUND_HALF_UP for money. Normalize names with NFC and casefold.\n Keep explicit None distinct from a missing key when combining settings.\n Check that the repair addresses the cause in the report and preserves its other stated expectations.\n+When removing duplicates, keep the first occurrence in encounter order and reverse the result only when requested.\n",
+      "id": "dedupe-a",
+      "lesson": "When removing duplicates, keep the first occurrence in encounter order and reverse the result only when requested.",
+      "target_cluster": "dedupe:edge_order",
+      "val": {
+        "pass_rate": 0.55,
+        "passed": 22,
+        "run_id": "stretch-val-7f8125fa871a46e3a6597d022d002031",
+        "tasks": [
+          {
+            "failed_tags": [
+              "edge_empty"
+            ],
+            "family": "chunk",
+            "passed": false,
+            "task_id": "val-chunk-09ac7d7dec"
+          },
+          {
+            "failed_tags": [
+              "edge_empty"
+            ],
+            "family": "chunk",
+            "passed": false,
+            "task_id": "val-chunk-0cb759c88b"
+          },
+          {
+            "failed_tags": [
+              "edge_empty"
+            ],
+            "family": "chunk",
+            "passed": false,
+            "task_id": "val-chunk-3877a78313"
+          },
+          {
+            "failed_tags": [
+              "edge_empty"
+            ],
+            "family": "chunk",
+            "passed": false,
+            "task_id": "val-chunk-89d0ae5397"
+          },
+          {
+            "failed_tags": [
+              "edge_empty"
+            ],
+            "family": "chunk",
+            "passed": false,
+            "task_id": "val-chunk-aca6163b3d"
+          },
+          {
+            "failed_tags": [],
+            "family": "dedupe",
+            "passed": true,
+            "task_id": "val-dedupe-3c9820757d"
+          },
+          {
+            "failed_tags": [],
+            "family": "dedupe",
+            "passed": true,
+            "task_id": "val-dedupe-461eceb584"
+          },
+          {
+            "failed_tags": [],
+            "family": "dedupe",
+            "passed": true,
+            "task_id": "val-dedupe-74750e9483"
+          },
+          {
+            "failed_tags": [],
+            "family": "dedupe",
+            "passed": true,
+            "task_id": "val-dedupe-830cba7bf4"
+          },
+          {
+            "failed_tags": [
+              "edge_order"
+            ],
+            "family": "dedupe",
+            "passed": false,
+            "task_id": "val-dedupe-fb3e7980ec"
+          },
+          {
+            "failed_tags": [],
+            "family": "merge_config",
+            "passed": true,
+            "task_id": "val-merge-config-42f448b180"
+          },
+          {
+            "failed_tags": [
+              "edge_none"
+            ],
+            "family": "merge_config",
+            "passed": false,
+            "task_id": "val-merge-config-47b56aaf6e"
+          },
+          {
+            "failed_tags": [],
+            "family": "merge_config",
+            "passed": true,
+            "task_id": "val-merge-config-49cb7a0c98"
+          },
+          {
+            "failed_tags": [
+              "edge_none"
+            ],
+            "family": "merge_config",
+            "passed": false,
+            "task_id": "val-merge-config-70676c0963"
+          },
+          {
+            "failed_tags": [],
+            "family": "merge_config",
+            "passed": true,
+            "task_id": "val-merge-config-ab1d9cd77f"
+          },
+          {
+            "failed_tags": [
+              "edge_window"
+            ],
+            "family": "moving_average",
+            "passed": false,
+            "task_id": "val-moving-average-238dbf7b4a"
+          },
+          {
+            "failed_tags": [
+              "edge_window"
+            ],
+            "family": "moving_average",
+            "passed": false,
+            "task_id": "val-moving-average-5a4990d9b5"
+          },
+          {
+            "failed_tags": [
+              "edge_window"
+            ],
+            "family": "moving_average",
+            "passed": false,
+            "task_id": "val-moving-average-653ea5ae1b"
+          },
+          {
+            "failed_tags": [
+              "edge_window"
+            ],
+            "family": "moving_average",
+            "passed": false,
+            "task_id": "val-moving-average-6936d479a1"
+          },
+          {
+            "failed_tags": [
+              "edge_window"
+            ],
+            "family": "moving_average",
+            "passed": false,
+            "task_id": "val-moving-average-9d10f19117"
+          },
+          {
+            "failed_tags": [],
+            "family": "normalize_name",
+            "passed": true,
+            "task_id": "val-normalize-name-3840694b19"
+          },
+          {
+            "failed_tags": [],
+            "family": "normalize_name",
+            "passed": true,
+            "task_id": "val-normalize-name-95239f00a4"
+          },
+          {
+            "failed_tags": [],
+            "family": "normalize_name",
+            "passed": true,
+            "task_id": "val-normalize-name-9e8f1ddaab"
+          },
+          {
+            "failed_tags": [],
+            "family": "normalize_name",
+            "passed": true,
+            "task_id": "val-normalize-name-af7c3eb6af"
+          },
+          {
+            "failed_tags": [
+              "edge_unicode"
+            ],
+            "family": "normalize_name",
+            "passed": false,
+            "task_id": "val-normalize-name-c8e7363539"
+          },
+          {
+            "failed_tags": [],
+            "family": "paginate",
+            "passed": true,
+            "task_id": "val-paginate-0e8af1df35"
+          },
+          {
+            "failed_tags": [],
+            "family": "paginate",
+            "passed": true,
+            "task_id": "val-paginate-2f5a39369a"
+          },
+          {
+            "failed_tags": [],
+            "family": "paginate",
+            "passed": true,
+            "task_id": "val-paginate-5fb5a41903"
+          },
+          {
+            "failed_tags": [],
+            "family": "paginate",
+            "passed": true,
+            "task_id": "val-paginate-cc75e65985"
+          },
+          {
+            "failed_tags": [],
+            "family": "paginate",
+            "passed": true,
+            "task_id": "val-paginate-f342dc4d55"
+          },
+          {
+            "failed_tags": [
+              "edge_tz"
+            ],
+            "family": "parse_ts",
+            "passed": false,
+            "task_id": "val-parse-ts-10e8fa469a"
+          },
+          {
+            "failed_tags": [],
+            "family": "parse_ts",
+            "passed": true,
+            "task_id": "val-parse-ts-4d8fba89f8"
+          },
+          {
+            "failed_tags": [],
+            "family": "parse_ts",
+            "passed": true,
+            "task_id": "val-parse-ts-72cdfc2e4b"
+          },
+          {
+            "failed_tags": [
+              "edge_tz"
+            ],
+            "family": "parse_ts",
+            "passed": false,
+            "task_id": "val-parse-ts-8ddd7cdd5c"
+          },
+          {
+            "failed_tags": [
+              "edge_tz"
+            ],
+            "family": "parse_ts",
+            "passed": false,
+            "task_id": "val-parse-ts-dec8951ad8"
+          },
+          {
+            "failed_tags": [],
+            "family": "round_money",
+            "passed": true,
+            "task_id": "val-round-money-07efdb38e6"
+          },
+          {
+            "failed_tags": [
+              "edge_rounding"
+            ],
+            "family": "round_money",
+            "passed": false,
+            "task_id": "val-round-money-1df8f3af68"
+          },
+          {
+            "failed_tags": [],
+            "family": "round_money",
+            "passed": true,
+            "task_id": "val-round-money-5f2bccfabe"
+          },
+          {
+            "failed_tags": [],
+            "family": "round_money",
+            "passed": true,
+            "task_id": "val-round-money-8efec29567"
+          },
+          {
+            "failed_tags": [],
+            "family": "round_money",
+            "passed": true,
+            "task_id": "val-round-money-a9c0827bec"
+          }
+        ],
+        "total": 40
+      }
+    },
+    {
+      "config_hash": "eb965397ed5ccbeab499d16e14bc6c60df0a10a27568d104157adea79dd5c24c",
+      "dev_task_ids": [
+        "dev-dedupe-8b4a15e2ea",
+        "dev-dedupe-d3da4beb4a"
+      ],
+      "diff": "--- a/system_prompt.md\n+++ b/system_prompt.md\n@@ -7,3 +7,4 @@\n Use Decimal and ROUND_HALF_UP for money. Normalize names with NFC and casefold.\n Keep explicit None distinct from a missing key when combining settings.\n Check that the repair addresses the cause in the report and preserves its other stated expectations.\n+Track the first occurrence in encounter order, including for lists, and omit the configured sentinel.\n",
+      "id": "dedupe-b",
+      "lesson": "Track the first occurrence in encounter order, including for lists, and omit the configured sentinel.",
+      "target_cluster": "dedupe:edge_order",
+      "val": {
+        "pass_rate": 0.6,
+        "passed": 24,
+        "run_id": "stretch-val-c72b4d91d0cf44da9a4406a1486918ec",
+        "tasks": [
+          {
+            "failed_tags": [
+              "edge_empty"
+            ],
+            "family": "chunk",
+            "passed": false,
+            "task_id": "val-chunk-09ac7d7dec"
+          },
+          {
+            "failed_tags": [
+              "edge_empty"
+            ],
+            "family": "chunk",
+            "passed": false,
+            "task_id": "val-chunk-0cb759c88b"
+          },
+          {
+            "failed_tags": [
+              "edge_empty"
+            ],
+            "family": "chunk",
+            "passed": false,
+            "task_id": "val-chunk-3877a78313"
+          },
+          {
+            "failed_tags": [
+              "edge_empty"
+            ],
+            "family": "chunk",
+            "passed": false,
+            "task_id": "val-chunk-89d0ae5397"
+          },
+          {
+            "failed_tags": [
+              "edge_empty"
+            ],
+            "family": "chunk",
+            "passed": false,
+            "task_id": "val-chunk-aca6163b3d"
+          },
+          {
+            "failed_tags": [],
+            "family": "dedupe",
+            "passed": true,
+            "task_id": "val-dedupe-3c9820757d"
+          },
+          {
+            "failed_tags": [],
+            "family": "dedupe",
+            "passed": true,
+            "task_id": "val-dedupe-461eceb584"
+          },
+          {
+            "failed_tags": [],
+            "family": "dedupe",
+            "passed": true,
+            "task_id": "val-dedupe-74750e9483"
+          },
+          {
+            "failed_tags": [],
+            "family": "dedupe",
+            "passed": true,
+            "task_id": "val-dedupe-830cba7bf4"
+          },
+          {
+            "failed_tags": [],
+            "family": "dedupe",
+            "passed": true,
+            "task_id": "val-dedupe-fb3e7980ec"
+          },
+          {
+            "failed_tags": [],
+            "family": "merge_config",
+            "passed": true,
+            "task_id": "val-merge-config-42f448b180"
+          },
+          {
+            "failed_tags": [],
+            "family": "merge_config",
+            "passed": true,
+            "task_id": "val-merge-config-47b56aaf6e"
+          },
+          {
+            "failed_tags": [
+              "edge_none"
+            ],
+            "family": "merge_config",
+            "passed": false,
+            "task_id": "val-merge-config-49cb7a0c98"
+          },
+          {
+            "failed_tags": [],
+            "family": "merge_config",
+            "passed": true,
+            "task_id": "val-merge-config-70676c0963"
+          },
+          {
+            "failed_tags": [],
+            "family": "merge_config",
+            "passed": true,
+            "task_id": "val-merge-config-ab1d9cd77f"
+          },
+          {
+            "failed_tags": [
+              "edge_window"
+            ],
+            "family": "moving_average",
+            "passed": false,
+            "task_id": "val-moving-average-238dbf7b4a"
+          },
+          {
+            "failed_tags": [
+              "edge_window"
+            ],
+            "family": "moving_average",
+            "passed": false,
+            "task_id": "val-moving-average-5a4990d9b5"
+          },
+          {
+            "failed_tags": [
+              "edge_window"
+            ],
+            "family": "moving_average",
+            "passed": false,
+            "task_id": "val-moving-average-653ea5ae1b"
+          },
+          {
+            "failed_tags": [
+              "edge_window"
+            ],
+            "family": "moving_average",
+            "passed": false,
+            "task_id": "val-moving-average-6936d479a1"
+          },
+          {
+            "failed_tags": [
+              "edge_window"
+            ],
+            "family": "moving_average",
+            "passed": false,
+            "task_id": "val-moving-average-9d10f19117"
+          },
+          {
+            "failed_tags": [
+              "edge_unicode"
+            ],
+            "family": "normalize_name",
+            "passed": false,
+            "task_id": "val-normalize-name-3840694b19"
+          },
+          {
+            "failed_tags": [],
+            "family": "normalize_name",
+            "passed": true,
+            "task_id": "val-normalize-name-95239f00a4"
+          },
+          {
+            "failed_tags": [],
+            "family": "normalize_name",
+            "passed": true,
+            "task_id": "val-normalize-name-9e8f1ddaab"
+          },
+          {
+            "failed_tags": [],
+            "family": "normalize_name",
+            "passed": true,
+            "task_id": "val-normalize-name-af7c3eb6af"
+          },
+          {
+            "failed_tags": [],
+            "family": "normalize_name",
+            "passed": true,
+            "task_id": "val-normalize-name-c8e7363539"
+          },
+          {
+            "failed_tags": [],
+            "family": "paginate",
+            "passed": true,
+            "task_id": "val-paginate-0e8af1df35"
+          },
+          {
+            "failed_tags": [
+              "edge_bounds"
+            ],
+            "family": "paginate",
+            "passed": false,
+            "task_id": "val-paginate-2f5a39369a"
+          },
+          {
+            "failed_tags": [],
+            "family": "paginate",
+            "passed": true,
+            "task_id": "val-paginate-5fb5a41903"
+          },
+          {
+            "failed_tags": [],
+            "family": "paginate",
+            "passed": true,
+            "task_id": "val-paginate-cc75e65985"
+          },
+          {
+            "failed_tags": [
+              "edge_bounds"
+            ],
+            "family": "paginate",
+            "passed": false,
+            "task_id": "val-paginate-f342dc4d55"
+          },
+          {
+            "failed_tags": [],
+            "family": "parse_ts",
+            "passed": true,
+            "task_id": "val-parse-ts-10e8fa469a"
+          },
+          {
+            "failed_tags": [],
+            "family": "parse_ts",
+            "passed": true,
+            "task_id": "val-parse-ts-4d8fba89f8"
+          },
+          {
+            "failed_tags": [],
+            "family": "parse_ts",
+            "passed": true,
+            "task_id": "val-parse-ts-72cdfc2e4b"
+          },
+          {
+            "failed_tags": [
+              "edge_tz"
+            ],
+            "family": "parse_ts",
+            "passed": false,
+            "task_id": "val-parse-ts-8ddd7cdd5c"
+          },
+          {
+            "failed_tags": [],
+            "family": "parse_ts",
+            "passed": true,
+            "task_id": "val-parse-ts-dec8951ad8"
+          },
+          {
+            "failed_tags": [],
+            "family": "round_money",
+            "passed": true,
+            "task_id": "val-round-money-07efdb38e6"
+          },
+          {
+            "failed_tags": [],
+            "family": "round_money",
+            "passed": true,
+            "task_id": "val-round-money-1df8f3af68"
+          },
+          {
+            "failed_tags": [
+              "edge_rounding"
+            ],
+            "family": "round_money",
+            "passed": false,
+            "task_id": "val-round-money-5f2bccfabe"
+          },
+          {
+            "failed_tags": [],
+            "family": "round_money",
+            "passed": true,
+            "task_id": "val-round-money-8efec29567"
+          },
+          {
+            "failed_tags": [],
+            "family": "round_money",
+            "passed": true,
+            "task_id": "val-round-money-a9c0827bec"
+          }
+        ],
+        "total": 40
+      }
+    },
+    {
+      "config_hash": "39e179176380bd077a2c3f33cba5c78290994b475248e181d323c3a06cb41a95",
+      "dev_task_ids": [
+        "dev-moving-average-67f4d2b7bd",
+        "dev-moving-average-e03ee8f35c"
+      ],
+      "diff": "--- a/system_prompt.md\n+++ b/system_prompt.md\n@@ -7,3 +7,4 @@\n Use Decimal and ROUND_HALF_UP for money. Normalize names with NFC and casefold.\n Keep explicit None distinct from a missing key when combining settings.\n Check that the repair addresses the cause in the report and preserves its other stated expectations.\n+For rolling means, reject an invalid window such as a nonpositive size or a size greater than the input length, including empty input.\n",
+      "id": "moving-a",
+      "lesson": "For rolling means, reject an invalid window such as a nonpositive size or a size greater than the input length, including empty input.",
+      "target_cluster": "moving_average:edge_window",
+      "val": {
+        "pass_rate": 0.725,
+        "passed": 29,
+        "run_id": "stretch-val-643971d993c14537ba710df0c557aa86",
+        "tasks": [
+          {
+            "failed_tags": [
+              "edge_empty"
+            ],
+            "family": "chunk",
+            "passed": false,
+            "task_id": "val-chunk-09ac7d7dec"
+          },
+          {
+            "failed_tags": [
+              "edge_empty"
+            ],
+            "family": "chunk",
+            "passed": false,
+            "task_id": "val-chunk-0cb759c88b"
+          },
+          {
+            "failed_tags": [
+              "edge_empty"
+            ],
+            "family": "chunk",
+            "passed": false,
+            "task_id": "val-chunk-3877a78313"
+          },
+          {
+            "failed_tags": [
+              "edge_empty"
+            ],
+            "family": "chunk",
+            "passed": false,
+            "task_id": "val-chunk-89d0ae5397"
+          },
+          {
+            "failed_tags": [
+              "edge_empty"
+            ],
+            "family": "chunk",
+            "passed": false,
+            "task_id": "val-chunk-aca6163b3d"
+          },
+          {
+            "failed_tags": [
+              "edge_order"
+            ],
+            "family": "dedupe",
+            "passed": false,
+            "task_id": "val-dedupe-3c9820757d"
+          },
+          {
+            "failed_tags": [
+              "edge_order"
+            ],
+            "family": "dedupe",
+            "passed": false,
+            "task_id": "val-dedupe-461eceb584"
+          },
+          {
+            "failed_tags": [
+              "edge_order"
+            ],
+            "family": "dedupe",
+            "passed": false,
+            "task_id": "val-dedupe-74750e9483"
+          },
+          {
+            "failed_tags": [
+              "edge_order"
+            ],
+            "family": "dedupe",
+            "passed": false,
+            "task_id": "val-dedupe-830cba7bf4"
+          },
+          {
+            "failed_tags": [
+              "edge_order"
+            ],
+            "family": "dedupe",
+            "passed": false,
+            "task_id": "val-dedupe-fb3e7980ec"
+          },
+          {
+            "failed_tags": [],
+            "family": "merge_config",
+            "passed": true,
+            "task_id": "val-merge-config-42f448b180"
+          },
+          {
+            "failed_tags": [],
+            "family": "merge_config",
+            "passed": true,
+            "task_id": "val-merge-config-47b56aaf6e"
+          },
+          {
+            "failed_tags": [],
+            "family": "merge_config",
+            "passed": true,
+            "task_id": "val-merge-config-49cb7a0c98"
+          },
+          {
+            "failed_tags": [],
+            "family": "merge_config",
+            "passed": true,
+            "task_id": "val-merge-config-70676c0963"
+          },
+          {
+            "failed_tags": [],
+            "family": "merge_config",
+            "passed": true,
+            "task_id": "val-merge-config-ab1d9cd77f"
+          },
+          {
+            "failed_tags": [],
+            "family": "moving_average",
+            "passed": true,
+            "task_id": "val-moving-average-238dbf7b4a"
+          },
+          {
+            "failed_tags": [],
+            "family": "moving_average",
+            "passed": true,
+            "task_id": "val-moving-average-5a4990d9b5"
+          },
+          {
+            "failed_tags": [],
+            "family": "moving_average",
+            "passed": true,
+            "task_id": "val-moving-average-653ea5ae1b"
+          },
+          {
+            "failed_tags": [],
+            "family": "moving_average",
+            "passed": true,
+            "task_id": "val-moving-average-6936d479a1"
+          },
+          {
+            "failed_tags": [],
+            "family": "moving_average",
+            "passed": true,
+            "task_id": "val-moving-average-9d10f19117"
+          },
+          {
+            "failed_tags": [],
+            "family": "normalize_name",
+            "passed": true,
+            "task_id": "val-normalize-name-3840694b19"
+          },
+          {
+            "failed_tags": [],
+            "family": "normalize_name",
+            "passed": true,
+            "task_id": "val-normalize-name-95239f00a4"
+          },
+          {
+            "failed_tags": [],
+            "family": "normalize_name",
+            "passed": true,
+            "task_id": "val-normalize-name-9e8f1ddaab"
+          },
+          {
+            "failed_tags": [],
+            "family": "normalize_name",
+            "passed": true,
+            "task_id": "val-normalize-name-af7c3eb6af"
+          },
+          {
+            "failed_tags": [],
+            "family": "normalize_name",
+            "passed": true,
+            "task_id": "val-normalize-name-c8e7363539"
+          },
+          {
+            "failed_tags": [],
+            "family": "paginate",
+            "passed": true,
+            "task_id": "val-paginate-0e8af1df35"
+          },
+          {
+            "failed_tags": [],
+            "family": "paginate",
+            "passed": true,
+            "task_id": "val-paginate-2f5a39369a"
+          },
+          {
+            "failed_tags": [
+              "edge_bounds"
+            ],
+            "family": "paginate",
+            "passed": false,
+            "task_id": "val-paginate-5fb5a41903"
+          },
+          {
+            "failed_tags": [],
+            "family": "paginate",
+            "passed": true,
+            "task_id": "val-paginate-cc75e65985"
+          },
+          {
+            "failed_tags": [],
+            "family": "paginate",
+            "passed": true,
+            "task_id": "val-paginate-f342dc4d55"
+          },
+          {
+            "failed_tags": [],
+            "family": "parse_ts",
+            "passed": true,
+            "task_id": "val-parse-ts-10e8fa469a"
+          },
+          {
+            "failed_tags": [],
+            "family": "parse_ts",
+            "passed": true,
+            "task_id": "val-parse-ts-4d8fba89f8"
+          },
+          {
+            "failed_tags": [],
+            "family": "parse_ts",
+            "passed": true,
+            "task_id": "val-parse-ts-72cdfc2e4b"
+          },
+          {
+            "failed_tags": [],
+            "family": "parse_ts",
+            "passed": true,
+            "task_id": "val-parse-ts-8ddd7cdd5c"
+          },
+          {
+            "failed_tags": [],
+            "family": "parse_ts",
+            "passed": true,
+            "task_id": "val-parse-ts-dec8951ad8"
+          },
+          {
+            "failed_tags": [],
+            "family": "round_money",
+            "passed": true,
+            "task_id": "val-round-money-07efdb38e6"
+          },
+          {
+            "failed_tags": [],
+            "family": "round_money",
+            "passed": true,
+            "task_id": "val-round-money-1df8f3af68"
+          },
+          {
+            "failed_tags": [],
+            "family": "round_money",
+            "passed": true,
+            "task_id": "val-round-money-5f2bccfabe"
+          },
+          {
+            "failed_tags": [],
+            "family": "round_money",
+            "passed": true,
+            "task_id": "val-round-money-8efec29567"
+          },
+          {
+            "failed_tags": [],
+            "family": "round_money",
+            "passed": true,
+            "task_id": "val-round-money-a9c0827bec"
+          }
+        ],
+        "total": 40
+      }
+    }
+  ],
+  "id": "S2",
+  "interpretation": "Điểm cao nhất trong mô phỏng lớn hơn tỷ lệ thật dù các ứng viên có cùng năng lực. Kết quả hai tập thực nghiệm còn có thể khác do thành phần và độ khó của tác vụ.",
+  "k": 5,
+  "mode": "mock",
+  "model": "qwen/qwen3-coder-30b-a3b-instruct",
+  "seed": 2311,
+  "selected_candidate": "moving-a",
+  "selected_val_b": {
+    "pass_rate": 0.65,
+    "passed": 13,
+    "run_id": "stretch-val_b-7285b200b8034b09b5184e20c7ba3934",
+    "tasks": [
+      {
+        "failed_tags": [
+          "edge_empty"
+        ],
+        "family": "chunk",
+        "passed": false,
+        "task_id": "val_b-chunk-753b6311d2"
+      },
+      {
+        "failed_tags": [
+          "edge_empty"
+        ],
+        "family": "chunk",
+        "passed": false,
+        "task_id": "val_b-chunk-80304f865c"
+      },
+      {
+        "failed_tags": [
+          "edge_empty"
+        ],
+        "family": "chunk",
+        "passed": false,
+        "task_id": "val_b-chunk-cc8e79d689"
+      },
+      {
+        "failed_tags": [
+          "edge_order"
+        ],
+        "family": "dedupe",
+        "passed": false,
+        "task_id": "val_b-dedupe-6d020d37af"
+      },
+      {
+        "failed_tags": [
+          "edge_order"
+        ],
+        "family": "dedupe",
+        "passed": false,
+        "task_id": "val_b-dedupe-ddc0e29603"
+      },
+      {
+        "failed_tags": [
+          "edge_order"
+        ],
+        "family": "dedupe",
+        "passed": false,
+        "task_id": "val_b-dedupe-ff521e2b25"
+      },
+      {
+        "failed_tags": [],
+        "family": "merge_config",
+        "passed": true,
+        "task_id": "val_b-merge-config-3d3f6132c1"
+      },
+      {
+        "failed_tags": [
+          "edge_none"
+        ],
+        "family": "merge_config",
+        "passed": false,
+        "task_id": "val_b-merge-config-74e7fc40bd"
+      },
+      {
+        "failed_tags": [],
+        "family": "moving_average",
+        "passed": true,
+        "task_id": "val_b-moving-average-229c54371a"
+      },
+      {
+        "failed_tags": [],
+        "family": "moving_average",
+        "passed": true,
+        "task_id": "val_b-moving-average-54a8467bc5"
+      },
+      {
+        "failed_tags": [],
+        "family": "moving_average",
+        "passed": true,
+        "task_id": "val_b-moving-average-8ecf8342cd"
+      },
+      {
+        "failed_tags": [],
+        "family": "normalize_name",
+        "passed": true,
+        "task_id": "val_b-normalize-name-03fe5db4a5"
+      },
+      {
+        "failed_tags": [],
+        "family": "normalize_name",
+        "passed": true,
+        "task_id": "val_b-normalize-name-ce7dc18bfe"
+      },
+      {
+        "failed_tags": [],
+        "family": "paginate",
+        "passed": true,
+        "task_id": "val_b-paginate-2444d3d099"
+      },
+      {
+        "failed_tags": [],
+        "family": "paginate",
+        "passed": true,
+        "task_id": "val_b-paginate-b782de71d2"
+      },
+      {
+        "failed_tags": [],
+        "family": "paginate",
+        "passed": true,
+        "task_id": "val_b-paginate-c5a1d6e2f0"
+      },
+      {
+        "failed_tags": [],
+        "family": "parse_ts",
+        "passed": true,
+        "task_id": "val_b-parse-ts-25f2e30d3f"
+      },
+      {
+        "failed_tags": [],
+        "family": "parse_ts",
+        "passed": true,
+        "task_id": "val_b-parse-ts-4933113c3f"
+      },
+      {
+        "failed_tags": [],
+        "family": "round_money",
+        "passed": true,
+        "task_id": "val_b-round-money-03b735cf9e"
+      },
+      {
+        "failed_tags": [],
+        "family": "round_money",
+        "passed": true,
+        "task_id": "val_b-round-money-5f9c04757b"
+      }
+    ],
+    "total": 20
+  },
+  "selection_rule": "Chọn số bài đạt val cao nhất. Nếu bằng nhau, lấy ID đứng trước theo thứ tự chữ cái.",
+  "simulation": {
+    "candidates": 5,
+    "mean_best": 0.69013,
+    "seed": 2311,
+    "tasks": 40,
+    "trials": 5000,
+    "true_rate": 0.6
+  },
+  "val_minus_val_b_pp": 7.5
+}
